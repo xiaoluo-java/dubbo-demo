@@ -1,0 +1,14 @@
+server:
+  port: 3033
+
+dubbo:
+  application:
+    name: dubbo-provider
+
+  registry:
+    address: nacos://127.0.0.1:8848
+    timeout: 10000
+
+  protocol:
+    name: dubbo # 服务之间通信使用的协议，这里是 Dubbo 私有协议
+    port: 20882 # 服务暴露端口，消费者连接 provider 就走这个端口

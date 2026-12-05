@@ -1,0 +1,15 @@
+server:
+  port: 3032
+
+
+dubbo:
+  application:
+    name: dubbo-consumer
+
+  registry:
+    address: nacos://127.0.0.1:8848
+    timeout: 10000
+
+  protocol:
+    name: dubbo
+    port: -1   # 消费者不需要固定端口，自动分配
